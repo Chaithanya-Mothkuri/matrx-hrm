@@ -1,8 +1,13 @@
 import {Outlet} from 'react-router-dom'
+
+import Header from '../../components/common/Header'
+import EmployeeSidebar from './EmployeeSidebar'
+
 const EmployeeLayout = () => {
   return (
     <>
-        <h1>Employee Layout</h1>
+        <Header userName="Employee Name" role="Employee"/>
+        <EmployeeSidebar />
         <Outlet />
     </>
     )
